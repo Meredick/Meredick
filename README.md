@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Meredick! 👋
 
-<!--
-**Meredick/Meredick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring QA Engineer | Software Development Student
 
-Here are some ideas to get you started:
+I'm passionate about software quality and technology, currently developing my skills in Software Testing and Quality Assurance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧪 QA Skills & Tools
+
+- **Manual Testing:** Test Case Design, Test Execution, Bug Reporting, Functional Testing.
+- **Web Automation:** Java, Selenium WebDriver, JUnit 5, Cucumber, Page Object Model.
+- **API Testing:** Postman.
+- **Other Technologies:** SQL, Git, GitHub.
+
+### 🚀 Featured Projects
+
+- **Manual Testing:** SauceDemo – Test Plan, Test Cases and Defect Documentation.
+- **Web Automation:** Automated testing using Selenium, Java and Cucumber.
+- **API Testing:** REST API testing using Postman.
+
+### 🎯 Currently Learning
+
+- API Test Automation.
+- JavaScript for Postman.
+- SQL for Software Testing.
+- Continuous Integration and Continuous Delivery (CI/CD).
+
+### 📫 Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/meredick-rodr%C3%ADguez-garc%C3%ADa/
+- GitHub: https://github.com/Meredick
